@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>HANNAN AHMED — Web, Mobile &amp; AI Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of HANNAN AHMED — a developer building for the web, shipping mobile apps and learning AI engineering in public."
+    />
+    <meta name="theme-color" content="#08080c" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+      <script>
+      />
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar"></span></div>
+
+    <header class="nav">
+      <div class="wrap nav__inner">
+        <a class="brand" href="#top" aria-label="HANNAN AHMED — home">
+          <span class="brand__mark">HA</span>
+          <span class="brand__text">
+            HANNAN AHMED
+            <small>web · mobile · ai</small>
+          </span>
+        </a>
+        <nav class="nav__links" aria-label="Sections">
+          <a href="#work">Work</a>
+          <a href="#skills">Skills</a>
+          <a href="#journey">Journey</a>
+          <a href="#about">About</a>
+        </nav>
+        <a class="btn btn--primary btn--sm nav__cta" href="#contact" data-magnetic>Let’s talk</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero" id="hero">
+        <div class="hero__dots" aria-hidden="true"></div>
+        <div class="hero__glow" aria-hidden="true"></div>
+
+        <div class="wrap hero__layout">
+          <div class="hero__copy">
+          <p class="eyebrow reveal"><span class="pulse" aria-hidden="true"></span> Open to internships &amp; junior roles</p>
+
+          <h1 class="hero__title">
+            <span class="hero__name reveal">HANNAN AHMED</span>
+            <span class="hero__role reveal">
+              <span class="grad-text" id="rotator" data-words="Web Developer|Mobile App Developer|AI Engineer">Web Developer</span><span class="caret" aria-hidden="true"></span>
+            </span>
+          </h1>
+
+          <p class="hero__lede reveal">
+            I build fast interfaces for the web, ship mobile apps, and train small models
+            that do useful work — learning all three in public, one project at a time.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary" href="#work" data-magnetic>
+              View my work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M5 12h13M12 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a class="btn btn--ghost" href="/cv.html" data-magnetic>
+              View CV
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 4v11M7.5 10.5l4.5 4.5 4.5-4.5M5 19.5h14" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            </div>
+          </div>
+
+          <div class="hero__visual reveal">
+            <div class="portrait">
+              <div class="portrait__frame">
+                <img
+                  src="/portrait.webp"
+                  alt="Portrait of HANNAN AHMED"
+                  width="731"
+                  height="1280"
+                  decoding="async"
+                  fetchpriority="high"
+                />
+              </div>
+              <div class="portrait__badge portrait__badge--top">
+                <span class="pulse" aria-hidden="true"></span> Open to work
+              </div>
+              <div class="portrait__badge portrait__badge--bottom">
+                <span class="mono">Focus</span> Web · Mobile · AI
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="hero__cue" href="#about" aria-label="Scroll to about">
+          <span>scroll</span>
+          <i aria-hidden="true"></i>
+        </a>
+      </section>
+
+      <!-- MARQUEE -->
+      <div class="marquee" aria-label="Technologies I work with">
+        <div class="marquee__track">
+          <ul class="marquee__list">
+            <li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind</li>
+            <li>React Native</li><li>Expo</li><li>Flutter</li><li>Node.js</li>
+            <li>Python</li><li>PyTorch</li><li>LangChain</li><li>OpenAI API</li>
+            <li>Git</li><li>Figma</li>
+          </ul>
+          <ul class="marquee__list" aria-hidden="true">
+            <li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind</li>
+            <li>React Native</li><li>Expo</li><li>Flutter</li><li>Node.js</li>
+            <li>Python</li><li>PyTorch</li><li>LangChain</li><li>OpenAI API</li>
+            <li>Git</li><li>Figma</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ABOUT -->
+      <section class="section" id="about">
+        <div class="wrap about">
+          <div class="about__text">
+            <p class="eyebrow reveal">01 — Who I am</p>
+            <h2 class="section__title reveal">Engineer in the making,<br />shipping as I learn.</h2>
+            <p class="section__lede reveal">
+              I started with HTML and CSS, moved into React, then picked up React Native —
+              and now I’m deep in AI engineering. I like building things that feel fast,
+              look considered, and actually solve a small problem well.
+            </p>
+            <p class="section__lede reveal">
+              Every project on this page is something I built to learn a piece of the stack,
+              not something I bought or cloned. If you’re looking for someone curious,
+              consistent and early in their career — that’s me.
+            </p>
+
+            <dl class="facts reveal">
+              <div><dt>Based in</dt><dd>Your city, Pakistan</dd></div>
+              <div><dt>Learning since</dt><dd>2024</dd></div>
+              <div><dt>Focus</dt><dd>Web · Mobile · AI</dd></div>
+              <div><dt>Status</dt><dd><span class="pulse" aria-hidden="true"></span> Open to work</dd></div>
+            </dl>
+          </div>
+
+          <div class="profile reveal" data-tilt>
+            <div class="profile__avatar">
+              <img
+                src="/public/protfolio about.jpeg"
+                alt="Portrait of HANNAN AHMED"
+                width="150"
+                height="150"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <p class="profile__name">HANNAN AHMED</p>
+            <p class="profile__role">Web · Mobile · AI Developer</p>
+            <ul class="profile__tags">
+              <li>React</li><li>React Native</li><li>Python</li>
+            </ul>
+            <p class="profile__note">“Still learning. Already building.”</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section" id="skills">
+        <div class="wrap">
+          <div class="section__head">
+            <p class="eyebrow reveal">02 — What I work with</p>
+            <h2 class="section__title reveal">Three tracks, one habit:<br />build until it clicks.</h2>
+            <p class="section__lede reveal">
+              I’m not claiming mastery of everything here — these are the tools I use weekly
+              and the levels I’d honestly rate myself at today.
+            </p>
+          </div>
+
+          <div class="skills" data-stagger>
+            <article class="skill reveal" style="--accent: #7c5cff">
+              <div class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="2.5" y="4" width="19" height="14" rx="2.5" />
+                  <path d="M2.5 8.4h19" />
+                  <circle cx="5.6" cy="6.3" r=".7" fill="currentColor" stroke="none" />
+                  <circle cx="8.1" cy="6.3" r=".7" fill="currentColor" stroke="none" />
+                </svg>
+              </div>
+              <h3>Web development</h3>
+              <p>Responsive interfaces, component systems and clean state — the part I reach for first.</p>
+              <ul class="chips"><li>HTML/CSS</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Tailwind</li></ul>
+              <ul class="bars">
+                <li><span>React / Next.js</span><span>78%</span><div class="bar"><i class="bar__fill" data-value="78"></i></div></li>
+                <li><span>CSS &amp; responsive UI</span><span>88%</span><div class="bar"><i class="bar__fill" data-value="88"></i></div></li>
+                <li><span>TypeScript</span><span>65%</span><div class="bar"><i class="bar__fill" data-value="65"></i></div></li>
+              </ul>
+            </article>
+
+            <article class="skill reveal" style="--accent: #22d3ee">
+              <div class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="7" y="2.5" width="10" height="19" rx="2.6" />
+                  <path d="M10.4 5.2h3.2" stroke-linecap="round" />
+                  <circle cx="12" cy="18.4" r=".8" fill="currentColor" stroke="none" />
+                </svg>
+              </div>
+              <h3>Mobile apps</h3>
+              <p>Cross-platform apps with native-feeling navigation, offline state and small, quick screens.</p>
+              <ul class="chips"><li>React Native</li><li>Expo</li><li>Flutter</li><li>Firebase</li></ul>
+              <ul class="bars">
+                <li><span>React Native / Expo</span><span>72%</span><div class="bar"><i class="bar__fill" data-value="72"></i></div></li>
+                <li><span>App UI patterns</span><span>76%</span><div class="bar"><i class="bar__fill" data-value="76"></i></div></li>
+                <li><span>Flutter</span><span>48%</span><div class="bar"><i class="bar__fill" data-value="48"></i></div></li>
+              </ul>
+            </article>
+
+            <article class="skill reveal" style="--accent: #c6ff4f">
+              <div class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="12" cy="12" r="3.3" />
+                  <path d="M12 2.8v3.4M12 17.8v3.4M4 7.8l2.9 1.7M17.1 14.5l2.9 1.7M4 16.2l2.9-1.7M17.1 9.5l2.9-1.7" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>AI engineering</h3>
+              <p>Prompting, retrieval and small models — the newest track, and the one I’m most excited about.</p>
+              <ul class="chips"><li>Python</li><li>PyTorch</li><li>LangChain</li><li>RAG</li><li>OpenAI API</li></ul>
+              <ul class="bars">
+                <li><span>Python for AI</span><span>70%</span><div class="bar"><i class="bar__fill" data-value="70"></i></div></li>
+                <li><span>LLM apps &amp; prompt design</span><span>62%</span><div class="bar"><i class="bar__fill" data-value="62"></i></div></li>
+                <li><span>PyTorch &amp; model training</span><span>45%</span><div class="bar"><i class="bar__fill" data-value="45"></i></div></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- WORK -->
+      <section class="section" id="work">
+        <div class="wrap">
+          <div class="section__head">
+            <p class="eyebrow reveal">03 — Selected work</p>
+            <h2 class="section__title reveal">Projects I built<br />to learn the stack.</h2>
+            <p class="section__lede reveal">Click any card to read the short case study: the problem, the build and what I took away from it.</p>
+          </div>
+
+          <div class="projects" data-stagger>
+            <!-- Project 1: web -->
+            <article class="project reveal" data-project="0" tabindex="0" role="button" aria-label="Open case study: Aurora Dashboard" style="--accent: #7c5cff">
+              <div class="project__media">
+                <div class="mock mock--browser">
+                  <div class="mock__chrome"><i></i><i></i><i></i><span>aurora.app/overview</span></div>
+                  <div class="mock__canvas">
+                    <div class="ui-side"><i></i><i></i><i></i><i></i></div>
+                    <div class="ui-main">
+                      <div class="ui-kpis"><i></i><i></i><i></i></div>
+                      <div class="ui-chart">
+                        <b style="--h: 42%"></b><b style="--h: 63%"></b><b style="--h: 38%"></b>
+                        <b style="--h: 79%"></b><b style="--h: 55%"></b><b style="--h: 88%"></b><b style="--h: 70%"></b>
+                      </div>
+                      <div class="ui-lines"><i></i><i></i></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project__body">
+                <div class="project__top"><span class="project__kicker">Web app</span><span class="project__arrow">↗</span></div>
+                <h3>Aurora Dashboard</h3>
+                <p>A dark analytics dashboard with live charts, date filters and a saved-view system.</p>
+                <ul class="tags"><li>React</li><li>TypeScript</li><li>Charts</li></ul>
+              </div>
+            </article>
+
+            <!-- Project 2: mobile -->
+            <article class="project reveal" data-project="1" tabindex="0" role="button" aria-label="Open case study: Habit Loop" style="--accent: #22d3ee">
+              <div class="project__media">
+                <div class="mock mock--phone">
+                  <div class="phone">
+                    <span class="phone__notch"></span>
+                    <div class="phone__app">
+                      <div class="phone__head"><i></i><i></i></div>
+                      <div class="phone__ring"><span>72<small>%</small></span></div>
+                      <div class="phone__bars"><i style="--h: 30%"></i><i style="--h: 55%"></i><i style="--h: 42%"></i><i style="--h: 80%"></i><i style="--h: 62%"></i><i style="--h: 90%"></i><i style="--h: 68%"></i></div>
+                      <div class="phone__list"><i></i><i></i><i></i></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project__body">
+                <div class="project__top"><span class="project__kicker">Mobile app</span><span class="project__arrow">↗</span></div>
+                <h3>Habit Loop</h3>
+                <p>A streak-based habit tracker with reminders, weekly rings and local-first storage.</p>
+                <ul class="tags"><li>React Native</li><li>Expo</li><li>AsyncStorage</li></ul>
+              </div>
+            </article>
+
+            <!-- Project 3: AI -->
+            <article class="project reveal" data-project="2" tabindex="0" role="button" aria-label="Open case study: Study Buddy AI" style="--accent: #c6ff4f">
+              <div class="project__media">
+                <div class="mock mock--ai">
+                  <div class="chat">
+                    <div class="bubble bubble--user"></div>
+                    <div class="bubble bubble--ai"><i></i><i></i><i></i><i></i></div>
+                    <div class="bubble bubble--user bubble--short"></div>
+                    <div class="bubble bubble--ai bubble--short"></div>
+                  </div>
+                  <div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+                  <span class="mock__chip">RAG · 4 docs</span>
+                </div>
+              </div>
+              <div class="project__body">
+                <div class="project__top"><span class="project__kicker">AI app</span><span class="project__arrow">↗</span></div>
+                <h3>Study Buddy AI</h3>
+                <p>Upload your notes, ask questions, get answers that cite the page they came from.</p>
+                <ul class="tags"><li>Python</li><li>LangChain</li><li>Vector search</li></ul>
+              </div>
+            </article>
+
+            <!-- Project 4: ML -->
+            <article class="project reveal" data-project="3" tabindex="0" role="button" aria-label="Open case study: SnapSort Vision" style="--accent: #f472b6">
+              <div class="project__media">
+                <div class="mock mock--vision">
+                  <div class="tiles">
+                    <i></i><i></i><i></i><i></i><i class="is-active"></i><i></i><i></i><i></i><i></i>
+                  </div>
+                  <span class="vision__tag">bird · 0.94</span>
+                </div>
+              </div>
+              <div class="project__body">
+                <div class="project__top"><span class="project__kicker">Machine learning</span><span class="project__arrow">↗</span></div>
+                <h3>SnapSort Vision</h3>
+                <p>A small image classifier trained on my own photos, served with a tiny FastAPI demo.</p>
+                <ul class="tags"><li>PyTorch</li><li>FastAPI</li><li>Colab</li></ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- JOURNEY -->
+      <section class="section" id="journey">
+        <div class="wrap">
+          <div class="section__head">
+            <p class="eyebrow reveal">04 — The journey</p>
+            <h2 class="section__title reveal">From first &lt;div&gt; to<br />my first model.</h2>
+          </div>
+
+          <div class="timeline" id="timeline">
+            <span class="timeline__line" aria-hidden="true"></span>
+            <ol class="timeline__list">
+            <li class="timeline__item reveal">
+              <span class="timeline__dot">2024</span>
+              <div>
+                <h3>Foundations</h3>
+                <p>HTML, CSS, JavaScript and Git. Built landing pages by hand until layout finally stopped feeling like magic.</p>
+              </div>
+            </li>
+            <li class="timeline__item reveal">
+              <span class="timeline__dot">2025</span>
+              <div>
+                <h3>Building for the web</h3>
+                <p>React, Next.js, TypeScript and Tailwind. Shipped my first real interfaces — dashboards, forms, small products.</p>
+              </div>
+            </li>
+            <li class="timeline__item reveal">
+              <span class="timeline__dot">2025</span>
+              <div>
+                <h3>Going mobile</h3>
+                <p>React Native with Expo, then Flutter basics. Same UI instincts, new constraints: small screens and offline state.</p>
+              </div>
+            </li>
+            <li class="timeline__item reveal">
+              <span class="timeline__dot timeline__dot--now">2026</span>
+              <div>
+                <h3>AI engineering</h3>
+                <p>Python, embeddings and retrieval, prompt design, and my first PyTorch training runs. Currently building small tools that actually help.</p>
+              </div>
+            </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATS -->
+      <section class="section section--tight" aria-label="Numbers so far">
+        <div class="wrap">
+          <div class="stats">
+            <div class="stat reveal"><b class="grad-text" data-count="12">0</b><span>Projects built</span></div>
+            <div class="stat reveal"><b class="grad-text" data-count="16">0</b><span>Technologies used</span></div>
+            <div class="stat reveal"><b class="grad-text" data-count="900" data-suffix="+">0</b><span>Hours learned</span></div>
+            <div class="stat reveal"><b class="grad-text" data-count="6">0</b><span>Certificates</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" id="contact">
+        <div class="wrap">
+          <div class="contact reveal">
+            <p class="eyebrow">05 — Contact</p>
+            <h2 class="contact__title">Let’s build<br />something together.</h2>
+            <p class="contact__lede">
+              I’m looking for an internship or junior role where I can keep learning fast.
+              Have a project, a question, or just want to say hi? My inbox is open.
+            </p>
+
+            <div class="contact__actions">
+              <a class="btn btn--primary" href="mailto:hello@yourname.dev" data-magnetic>haprogrammer@gmail.com</a>
+              <button class="btn btn--ghost" type="button" id="copy-email" data-email="haprogrammer@gmail.com" data-magnetic>
+                Copy email
+              </button>
+            </div>
+
+            <ul class="socials">
+              <li><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://x.com/" target="_blank" rel="noreferrer">X <span aria-hidden="true">↗</span></a></li>
+              <li><a href="mailto:hello@yourname.dev">Email <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- MOBILE TAB BAR (<=780px) -->
+    <nav class="tabbar" aria-label="Quick sections">
+      <a href="#work">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="7" width="18" height="13" rx="2.5" />
+          <path d="M8.5 7V5.5A2.5 2.5 0 0 1 11 3h2a2.5 2.5 0 0 1 2.5 2.5V7" />
+        </svg>
+        <span>Work</span>
+      </a>
+      <a href="#skills">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3 3 7.8l9 4.9 9-4.9L12 3Z" />
+          <path d="M3 12.4 12 17.3 21 12.4" />
+          <path d="M3 16.9 12 21.8 21 16.9" />
+        </svg>
+        <span>Skills</span>
+      </a>
+      <a href="#about">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="3.6" />
+          <path d="M4.8 20.6a7.2 7.2 0 0 1 14.4 0" />
+        </svg>
+        <span>About</span>
+      </a>
+      <a href="#contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2.5" />
+          <path d="m3.6 7.4 8.4 6 8.4-6" />
+        </svg>
+        <span>Contact</span>
+      </a>
+    </nav>
+
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <p>© <span id="year">2026</span> HANNAN AHMED · Designed &amp; built by me.</p>
+        <a class="footer__top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+
+    <!-- PROJECT MODAL -->
+    <div class="modal" id="project-modal" hidden>
+      <div class="modal__backdrop" data-close></div>
+      <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal__close" type="button" data-close aria-label="Close case study">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="modal__content" id="modal-content"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Email copied</div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
