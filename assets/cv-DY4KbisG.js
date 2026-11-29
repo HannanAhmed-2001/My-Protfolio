@@ -1,0 +1,1 @@
+import"./base-XCVZvhL6.js";document.getElementById(`print-cv`)?.addEventListener(`click`,()=>window.print());
